@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="74" y1="47" x2="730" y2="575" gradientUnits="userSpaceOnUse"><stop stop-color="#173B63"/><stop offset="1" stop-color="#07182F"/></linearGradient>
+    <linearGradient id="floor" x1="155" y1="295" x2="665" y2="536" gradientUnits="userSpaceOnUse"><stop stop-color="#294E73"/><stop offset="1" stop-color="#122D4C"/></linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <path d="M0 465 400 320l400 145v135H0V465Z" fill="#0A2039"/>
+  <path d="m160 381 240-90 240 90v125l-240 88-240-88V381Z" fill="url(#floor)" stroke="#52789B" stroke-opacity=".6" stroke-width="2"/>
+  <path d="m160 381 240 89 240-89M400 470v124" stroke="#7193B1" stroke-opacity=".5" stroke-width="2"/>
+  <path d="m209 399 191-70 191 70v82l-191 71-191-71v-82Z" fill="#102846" stroke="#6385A4" stroke-opacity=".6"/>
+  <path d="m209 399 191 71 191-71M400 470v82" stroke="#6385A4" stroke-opacity=".55"/>
+  <path d="M293 418v-88l107-39 107 39v88" stroke="#7798B5" stroke-width="3"/>
+  <path d="M293 330h214M348 310v89M454 310v89" stroke="#7798B5" stroke-width="3"/>
+  <rect x="375" y="350" width="50" height="34" rx="8" fill="#F47820"/>
+  <path d="M385 366a15 15 0 0 1 30 0M390 366a10 10 0 0 1 20 0M399 371h2" stroke="#102846" stroke-width="3" stroke-linecap="round"/>
+  <path d="M400 347v-47M400 300c-34 0-62 13-84 34M400 300c34 0 62 13 84 34M400 280c-50 0-92 19-121 49M400 280c50 0 92 19 121 49" stroke="#FF9B47" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <g fill="#4DE0A4"><circle cx="258" cy="374" r="7"/><circle cx="541" cy="374" r="7"/><circle cx="332" cy="436" r="6"/><circle cx="469" cy="436" r="6"/></g>
+  <g stroke="#4DE0A4" stroke-opacity=".45" stroke-width="2"><path d="m258 374 117-18M541 374l-116-18M332 436l43-66M469 436l-44-66"/></g>
+  <rect x="52" y="48" width="214" height="54" rx="12" fill="#0B213B" stroke="#446889"/>
+  <circle cx="78" cy="75" r="7" fill="#4DE0A4"/>
+  <text x="96" y="80" fill="#E4EDF5" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1">WI-FI ENTREPRISE</text>
+</svg>

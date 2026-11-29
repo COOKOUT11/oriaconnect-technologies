@@ -2,7 +2,7 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #07182f;
 }
 
 @theme inline {
@@ -12,15 +12,88 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+a, button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.nav-link {
+  position: relative;
+  padding-block: 0.4rem;
+  color: #dbe7f5;
+  transition: color 180ms ease;
+}
+
+.nav-link:hover {
+  color: #ff8a24;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  transform: scaleX(0);
+  background: #ff8a24;
+  transition: transform 180ms ease;
+}
+
+.nav-link:hover::after {
+  transform: scaleX(1);
+}
+
+.section-label {
+  color: #ed7b1f;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.contact-field {
+  display: block;
+  width: 100%;
+  border: 1px solid #dbe3ec;
+  border-radius: 0.375rem;
+  background-color: #fff;
+  padding: 0.8rem 0.9rem;
+  color: #07182f;
+  font-size: 0.875rem;
+  outline: none;
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.contact-field::placeholder {
+  color: #94a3b8;
+}
+
+.contact-field:focus {
+  border-color: #ed7b1f;
+  box-shadow: 0 0 0 3px rgb(237 123 31 / 14%);
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to right, transparent 0%, black 55%, black 100%);
+}
+
+
+@media (max-width: 640px) {
+  .hero-grid {
+    background-size: 36px 36px;
+  }
 }
