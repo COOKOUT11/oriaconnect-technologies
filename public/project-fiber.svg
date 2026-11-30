@@ -1,28 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" fill="none">
   <defs>
-    <linearGradient id="bg" x1="67" y1="55" x2="728" y2="576" gradientUnits="userSpaceOnUse"><stop stop-color="#163A62"/><stop offset="1" stop-color="#07182F"/></linearGradient>
-    <linearGradient id="cable" x1="114" y1="473" x2="643" y2="156" gradientUnits="userSpaceOnUse"><stop stop-color="#F47820"/><stop offset="1" stop-color="#FFC078"/></linearGradient>
+    <linearGradient id="bg" x1="67" y1="55" x2="728" y2="576" gradientUnits="userSpaceOnUse"><stop stop-color="#2563EB"/><stop offset="1" stop-color="#0F172A"/></linearGradient>
+    <linearGradient id="cable" x1="114" y1="473" x2="643" y2="156" gradientUnits="userSpaceOnUse"><stop stop-color="#2563EB"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
   </defs>
   <rect width="800" height="600" fill="url(#bg)"/>
-  <path d="M0 460 800 308v292H0V460Z" fill="#0A2039"/>
-  <path d="M0 478 800 324" stroke="#294D70" stroke-width="2"/>
-  <path d="M0 521 800 367" stroke="#294D70" stroke-width="2"/>
-  <path d="M0 566 800 410" stroke="#294D70" stroke-width="2"/>
-  <path d="m132 454 197-78v-95l-115-47-85 36v184l85 38 115-45M329 281l106-44 133 54v143l-133 51-106-41" stroke="#6D91B0" stroke-width="3"/>
-  <path d="M182 234v215M248 261v215M435 237v248M500 262v180" stroke="#6D91B0" stroke-width="2" opacity=".65"/>
+  <path d="M0 460 800 308v292H0V460Z" fill="#0F172A"/>
+  <path d="M0 478 800 324" stroke="#2563EB" stroke-width="2"/>
+  <path d="M0 521 800 367" stroke="#2563EB" stroke-width="2"/>
+  <path d="M0 566 800 410" stroke="#2563EB" stroke-width="2"/>
+  <path d="m132 454 197-78v-95l-115-47-85 36v184l85 38 115-45M329 281l106-44 133 54v143l-133 51-106-41" stroke="#2563EB" stroke-width="3"/>
+  <path d="M182 234v215M248 261v215M435 237v248M500 262v180" stroke="#2563EB" stroke-width="2" opacity=".65"/>
   <path d="M198 409c75 22 107-67 157-75s57 42 109 20 67-99 139-119" stroke="url(#cable)" stroke-width="9" stroke-linecap="round"/>
-  <path d="M198 409c75 22 107-67 157-75s57 42 109 20 67-99 139-119" stroke="#FFF0D7" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 12"/>
-  <circle cx="198" cy="409" r="13" fill="#F47820" stroke="#FFE1BD" stroke-width="4"/>
-  <circle cx="325" cy="341" r="10" fill="#102846" stroke="#FF9B47" stroke-width="4"/>
-  <circle cx="464" cy="354" r="10" fill="#102846" stroke="#FF9B47" stroke-width="4"/>
-  <circle cx="603" cy="235" r="13" fill="#F47820" stroke="#FFE1BD" stroke-width="4"/>
-  <path d="M603 235v-86m0 0-31 31m31-31 31 31" stroke="#FF9B47" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="492" y="90" width="227" height="112" rx="14" fill="#0B213B" stroke="#52789B" stroke-width="2"/>
-  <text x="516" y="122" fill="#AFC2D5" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">FIBRE OPTIQUE</text>
+  <path d="M198 409c75 22 107-67 157-75s57 42 109 20 67-99 139-119" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 12"/>
+  <circle cx="198" cy="409" r="13" fill="#2563EB" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="325" cy="341" r="10" fill="#0F172A" stroke="#3B82F6" stroke-width="4"/>
+  <circle cx="464" cy="354" r="10" fill="#0F172A" stroke="#3B82F6" stroke-width="4"/>
+  <circle cx="603" cy="235" r="13" fill="#2563EB" stroke="#FFFFFF" stroke-width="4"/>
+  <path d="M603 235v-86m0 0-31 31m31-31 31 31" stroke="#3B82F6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="492" y="90" width="227" height="112" rx="14" fill="#0F172A" stroke="#2563EB" stroke-width="2"/>
+  <text x="516" y="122" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">FIBRE OPTIQUE</text>
   <text x="516" y="163" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="28" font-weight="700">10 Gb/s</text>
-  <circle cx="681" cy="120" r="5" fill="#4DE0A4"/>
-  <path d="M516 178h177" stroke="#365878"/>
-  <rect x="52" y="48" width="188" height="54" rx="12" fill="#0B213B" stroke="#446889"/>
-  <circle cx="78" cy="75" r="7" fill="#4DE0A4"/>
-  <text x="96" y="80" fill="#E4EDF5" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1">FIBRE OPTIQUE</text>
+  <circle cx="681" cy="120" r="5" fill="#3B82F6"/>
+  <path d="M516 178h177" stroke="#2563EB"/>
+  <rect x="52" y="48" width="188" height="54" rx="12" fill="#0F172A" stroke="#2563EB"/>
+  <circle cx="78" cy="75" r="7" fill="#3B82F6"/>
+  <text x="96" y="80" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1">FIBRE OPTIQUE</text>
 </svg>

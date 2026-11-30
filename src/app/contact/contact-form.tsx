@@ -25,8 +25,8 @@ export default function ContactForm() {
   return (
     <form onSubmit={handleSubmit} className="space-y-5">
       <div className="grid gap-5 sm:grid-cols-2">
-        <label className="block text-sm font-semibold text-[#07182f]">
-          Nom complet <span className="text-[#ed7b1f]">*</span>
+        <label className="block text-sm font-semibold text-primary">
+          Nom complet <span className="text-secondary">*</span>
           <input
             required
             name="name"
@@ -35,7 +35,7 @@ export default function ContactForm() {
             className="contact-field mt-2"
           />
         </label>
-        <label className="block text-sm font-semibold text-[#07182f]">
+        <label className="block text-sm font-semibold text-primary">
           Entreprise
           <input
             name="company"
@@ -46,8 +46,8 @@ export default function ContactForm() {
         </label>
       </div>
       <div className="grid gap-5 sm:grid-cols-2">
-        <label className="block text-sm font-semibold text-[#07182f]">
-          Adresse e-mail <span className="text-[#ed7b1f]">*</span>
+        <label className="block text-sm font-semibold text-primary">
+          Adresse e-mail <span className="text-secondary">*</span>
           <input
             required
             type="email"
@@ -57,7 +57,7 @@ export default function ContactForm() {
             className="contact-field mt-2"
           />
         </label>
-        <label className="block text-sm font-semibold text-[#07182f]">
+        <label className="block text-sm font-semibold text-primary">
           Téléphone
           <input
             type="tel"
@@ -68,7 +68,7 @@ export default function ContactForm() {
           />
         </label>
       </div>
-      <label className="block text-sm font-semibold text-[#07182f]">
+      <label className="block text-sm font-semibold text-primary">
         Sujet de votre demande
         <select name="subject" defaultValue="Demande de devis" className="contact-field mt-2">
           <option>Demande de devis</option>
@@ -79,8 +79,8 @@ export default function ContactForm() {
           <option>Autre demande</option>
         </select>
       </label>
-      <label className="block text-sm font-semibold text-[#07182f]">
-        Votre message <span className="text-[#ed7b1f]">*</span>
+      <label className="block text-sm font-semibold text-primary">
+        Votre message <span className="text-secondary">*</span>
         <textarea
           required
           name="message"
@@ -91,14 +91,14 @@ export default function ContactForm() {
       </label>
       <button
         type="submit"
-        className="inline-flex items-center gap-3 rounded-md bg-[#ff8a24] px-7 py-4 text-sm font-bold text-[#07182f] transition hover:-translate-y-0.5 hover:bg-orange-300"
+        className="inline-flex items-center gap-3 rounded-md bg-secondary px-7 py-4 text-sm font-bold text-on-primary shadow-md transition hover:-translate-y-0.5 hover:bg-secondary-hover"
       >
         Envoyer ma demande
         <svg viewBox="0 0 20 20" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
           <path d="M3 10h13M10 4l6 6-6 6" />
         </svg>
       </button>
-      <p className="text-xs leading-5 text-slate-500">
+      <p className="text-xs leading-5 text-muted">
         Votre application de messagerie s’ouvrira pour envoyer votre demande.
       </p>
     </form>

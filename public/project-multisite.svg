@@ -1,36 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" fill="none">
   <defs>
-    <linearGradient id="bg" x1="63" y1="34" x2="742" y2="575" gradientUnits="userSpaceOnUse"><stop stop-color="#173B63"/><stop offset="1" stop-color="#07182F"/></linearGradient>
-    <linearGradient id="path" x1="160" y1="370" x2="654" y2="235" gradientUnits="userSpaceOnUse"><stop stop-color="#FF8A24"/><stop offset="1" stop-color="#66A7E8"/></linearGradient>
+    <linearGradient id="bg" x1="63" y1="34" x2="742" y2="575" gradientUnits="userSpaceOnUse"><stop stop-color="#2563EB"/><stop offset="1" stop-color="#0F172A"/></linearGradient>
+    <linearGradient id="path" x1="160" y1="370" x2="654" y2="235" gradientUnits="userSpaceOnUse"><stop stop-color="#2563EB"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
   </defs>
   <rect width="800" height="600" fill="url(#bg)"/>
-  <path d="M0 428c115-46 233-50 347-13 139 45 279 17 453-65v250H0V428Z" fill="#0A2039"/>
-  <path d="M0 460c148-56 242-30 365 6 127 37 272 5 435-67M0 506c148-56 242-30 365 6 127 37 272 5 435-67M0 552c148-56 242-30 365 6 127 37 272 5 435-67" stroke="#294D70" stroke-width="2"/>
+  <path d="M0 428c115-46 233-50 347-13 139 45 279 17 453-65v250H0V428Z" fill="#0F172A"/>
+  <path d="M0 460c148-56 242-30 365 6 127 37 272 5 435-67M0 506c148-56 242-30 365 6 127 37 272 5 435-67M0 552c148-56 242-30 365 6 127 37 272 5 435-67" stroke="#2563EB" stroke-width="2"/>
   <path d="M167 349c89-126 198-142 266-31s139 117 208-24" stroke="url(#path)" stroke-width="4" stroke-dasharray="10 10"/>
-  <path d="M167 349 433 318l208-24M167 349l266 169 208-224M433 318v200" stroke="#416789" stroke-width="2" stroke-dasharray="5 8"/>
+  <path d="M167 349 433 318l208-24M167 349l266 169 208-224M433 318v200" stroke="#2563EB" stroke-width="2" stroke-dasharray="5 8"/>
   <g>
-    <path d="m111 235 56-30 56 30v105l-56 31-56-31V235Z" fill="#102846" stroke="#7C9AB5" stroke-width="3"/>
-    <path d="m128 253 39-21 39 21v73l-39 22-39-22v-73Z" fill="#183A5B"/>
-    <path d="M145 299v-25l22-12 22 12v25M157 321v-20h20v20" stroke="#9CB2C8" stroke-width="3"/>
-    <circle cx="167" cy="349" r="11" fill="#F47820" stroke="#FFE0BB" stroke-width="4"/>
+    <path d="m111 235 56-30 56 30v105l-56 31-56-31V235Z" fill="#0F172A" stroke="#3B82F6" stroke-width="3"/>
+    <path d="m128 253 39-21 39 21v73l-39 22-39-22v-73Z" fill="#2563EB"/>
+    <path d="M145 299v-25l22-12 22 12v25M157 321v-20h20v20" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="167" cy="349" r="11" fill="#2563EB" stroke="#FFFFFF" stroke-width="4"/>
   </g>
   <g>
-    <path d="m377 204 56-30 56 30v105l-56 31-56-31V204Z" fill="#102846" stroke="#7C9AB5" stroke-width="3"/>
-    <path d="m394 222 39-21 39 21v73l-39 22-39-22v-73Z" fill="#183A5B"/>
-    <path d="M411 268v-25l22-12 22 12v25M423 290v-20h20v20" stroke="#9CB2C8" stroke-width="3"/>
-    <circle cx="433" cy="318" r="11" fill="#F47820" stroke="#FFE0BB" stroke-width="4"/>
+    <path d="m377 204 56-30 56 30v105l-56 31-56-31V204Z" fill="#0F172A" stroke="#3B82F6" stroke-width="3"/>
+    <path d="m394 222 39-21 39 21v73l-39 22-39-22v-73Z" fill="#2563EB"/>
+    <path d="M411 268v-25l22-12 22 12v25M423 290v-20h20v20" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="433" cy="318" r="11" fill="#2563EB" stroke="#FFFFFF" stroke-width="4"/>
   </g>
   <g>
-    <path d="m585 177 56-30 56 30v105l-56 31-56-31V177Z" fill="#102846" stroke="#7C9AB5" stroke-width="3"/>
-    <path d="m602 195 39-21 39 21v73l-39 22-39-22v-73Z" fill="#183A5B"/>
-    <path d="M619 241v-25l22-12 22 12v25M631 263v-20h20v20" stroke="#9CB2C8" stroke-width="3"/>
-    <circle cx="641" cy="294" r="11" fill="#F47820" stroke="#FFE0BB" stroke-width="4"/>
+    <path d="m585 177 56-30 56 30v105l-56 31-56-31V177Z" fill="#0F172A" stroke="#3B82F6" stroke-width="3"/>
+    <path d="m602 195 39-21 39 21v73l-39 22-39-22v-73Z" fill="#2563EB"/>
+    <path d="M619 241v-25l22-12 22 12v25M631 263v-20h20v20" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="641" cy="294" r="11" fill="#2563EB" stroke="#FFFFFF" stroke-width="4"/>
   </g>
-  <rect x="52" y="48" width="202" height="54" rx="12" fill="#0B213B" stroke="#446889"/>
-  <circle cx="78" cy="75" r="7" fill="#4DE0A4"/>
-  <text x="96" y="80" fill="#E4EDF5" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1">RÉSEAU MULTISITE</text>
-  <rect x="505" y="420" width="201" height="56" rx="12" fill="#0B213B" stroke="#446889"/>
-  <circle cx="528" cy="448" r="6" fill="#4DE0A4"/>
-  <text x="546" y="445" fill="#AFC2D5" font-family="Arial,sans-serif" font-size="11" font-weight="700">TUNNEL VPN</text>
+  <rect x="52" y="48" width="202" height="54" rx="12" fill="#0F172A" stroke="#2563EB"/>
+  <circle cx="78" cy="75" r="7" fill="#3B82F6"/>
+  <text x="96" y="80" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1">RÉSEAU MULTISITE</text>
+  <rect x="505" y="420" width="201" height="56" rx="12" fill="#0F172A" stroke="#2563EB"/>
+  <circle cx="528" cy="448" r="6" fill="#3B82F6"/>
+  <text x="546" y="445" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="11" font-weight="700">TUNNEL VPN</text>
   <text x="546" y="461" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="13" font-weight="700">CONNEXION SÉCURISÉE</text>
 </svg>

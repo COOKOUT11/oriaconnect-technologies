@@ -70,8 +70,8 @@ const contactDetails = [
 
 export default function ContactPage() {
   return (
-    <main className="min-h-screen bg-[#f4f7fb]">
-      <header className="border-b border-white/10 bg-[#07182f] text-white">
+    <main className="min-h-screen bg-surface">
+      <header className="border-b border-border/70 bg-background text-primary shadow-sm">
         <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 lg:px-8">
           <Link href="/" className="flex items-center gap-3" aria-label="OriaConnect Technologies - Accueil">
             <Image src="/oria-logo.svg" alt="OriaConnect Technologies" width={480} height={96} priority className="h-11 w-[220px] sm:w-[250px]" />
@@ -80,37 +80,37 @@ export default function ContactPage() {
             <Link className="nav-link" href="/">Accueil</Link>
             <Link className="nav-link" href="/#services">Services</Link>
             <Link className="nav-link" href="/#realisations">Réalisations</Link>
-            <Link className="rounded-md bg-[#ff8a24] px-5 py-3 font-bold text-[#07182f] transition hover:bg-orange-300" href="/contact">Contact</Link>
+            <Link className="rounded-md bg-secondary px-5 py-3 font-semibold text-on-primary shadow-sm transition hover:bg-secondary-hover" href="/contact">Contact</Link>
           </nav>
-          <Link className="rounded-md bg-[#ff8a24] px-4 py-3 text-sm font-bold text-[#07182f] md:hidden" href="/">Accueil</Link>
+          <Link className="rounded-md bg-secondary px-4 py-3 text-sm font-semibold text-on-primary md:hidden" href="/">Accueil</Link>
         </div>
       </header>
 
-      <section className="relative overflow-hidden bg-[#07182f] py-16 text-white sm:py-20">
+      <section className="brand-gradient relative overflow-hidden py-16 text-on-primary sm:py-20">
         <div className="hero-grid absolute inset-0 opacity-20" />
         <div className="relative mx-auto max-w-7xl px-5 lg:px-8">
-          <p className="section-label text-orange-400">Parlons de votre projet</p>
+          <p className="section-label section-label-inverse">Parlons de votre projet</p>
           <h1 className="mt-4 max-w-3xl text-4xl font-bold leading-tight sm:text-5xl">
             Construisons ensemble votre prochaine connexion.
           </h1>
-          <p className="mt-5 max-w-2xl leading-7 text-slate-300">
+          <p className="mt-5 max-w-2xl leading-7 text-muted-inverse">
             Notre équipe est à votre écoute pour étudier vos besoins en réseau, télécommunications et sécurité.
           </p>
         </div>
       </section>
 
       <section className="mx-auto grid max-w-7xl gap-8 px-5 py-14 lg:grid-cols-[1.15fr_.85fr] lg:px-8 lg:py-20">
-        <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-[0_20px_60px_rgba(7,24,47,.06)] sm:p-9">
+        <div className="rounded-2xl border border-border-subtle bg-background p-6 shadow-xl shadow-primary/5 sm:p-9">
           <div className="mb-8">
-            <h2 className="text-2xl font-bold text-[#07182f]">Envoyez-nous un message</h2>
-            <p className="mt-2 text-sm leading-6 text-slate-500">Décrivez votre besoin, nous vous répondrons dans les meilleurs délais.</p>
+            <h2 className="text-2xl font-bold text-primary">Envoyez-nous un message</h2>
+            <p className="mt-2 text-sm leading-6 text-muted">Décrivez votre besoin, nous vous répondrons dans les meilleurs délais.</p>
           </div>
           <ContactForm />
         </div>
 
         <aside className="space-y-6">
-          <div className="rounded-2xl bg-[#07182f] p-6 text-white sm:p-8">
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-orange-400">Coordonnées</p>
+          <div className="rounded-2xl bg-primary p-6 text-on-primary shadow-lg sm:p-8">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-on-primary">Coordonnées</p>
             <h2 className="mt-3 text-2xl font-bold">Restons en contact</h2>
             <div className="mt-7 space-y-6">
               {contactDetails.map((detail) => (
@@ -121,29 +121,29 @@ export default function ContactPage() {
                   rel={detail.label === "Adresse" ? "noreferrer" : undefined}
                   className="group flex items-center gap-4"
                 >
-                  <span className="grid h-11 w-11 shrink-0 place-items-center rounded-lg border border-orange-400/25 bg-orange-400/10 text-orange-300 [&>svg]:h-5 [&>svg]:w-5">
+                  <span className="grid h-11 w-11 shrink-0 place-items-center rounded-lg border border-focus/25 bg-focus/10 text-on-primary [&>svg]:h-5 [&>svg]:w-5">
                     {detail.icon}
                   </span>
                   <span>
-                    <span className="block text-xs text-slate-400">{detail.label}</span>
-                    <span className="mt-1 block text-sm font-semibold transition group-hover:text-orange-300">{detail.value}</span>
+                    <span className="block text-xs text-muted-inverse">{detail.label}</span>
+                    <span className="mt-1 block text-sm font-semibold transition group-hover:text-on-primary">{detail.value}</span>
                   </span>
                 </a>
               ))}
             </div>
           </div>
 
-          <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white">
+          <div className="overflow-hidden rounded-2xl border border-border-subtle bg-background shadow-sm">
             <div className="flex items-center justify-between px-5 py-4">
               <div>
-                <h2 className="font-bold text-[#07182f]">Nous trouver</h2>
-                <p className="mt-1 text-xs text-slate-500">Abidjan, Côte d’Ivoire</p>
+                <h2 className="font-bold text-primary">Nous trouver</h2>
+                <p className="mt-1 text-xs text-muted">Abidjan, Côte d’Ivoire</p>
               </div>
               <a
                 href="https://www.google.com/maps/search/?api=1&query=Abidjan%2C%20C%C3%B4te%20d%27Ivoire"
                 target="_blank"
                 rel="noreferrer"
-                className="text-xs font-bold text-[#ed7b1f] hover:text-[#07182f]"
+                className="text-xs font-bold text-secondary hover:text-secondary-hover"
               >
                 Ouvrir la carte ↗
               </a>
@@ -159,10 +159,10 @@ export default function ContactPage() {
         </aside>
       </section>
 
-      <footer className="bg-[#061426] text-slate-400">
+      <footer className="bg-primary text-muted-inverse">
         <div className="mx-auto flex max-w-7xl flex-col gap-3 px-5 py-6 text-xs sm:flex-row sm:items-center sm:justify-between lg:px-8">
           <Link href="/" aria-label="OriaConnect Technologies - Accueil">
-            <Image src="/oria-logo.svg" alt="OriaConnect Technologies" width={480} height={96} className="h-10 w-[220px]" />
+            <Image src="/oria-logo-inverse.svg" alt="OriaConnect Technologies" width={480} height={96} className="h-10 w-[220px]" />
           </Link>
           <p>© 2026 OriaConnect Technologies. Tous droits réservés.</p>
         </div>

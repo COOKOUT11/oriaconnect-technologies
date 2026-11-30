@@ -1,43 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
   <defs>
     <linearGradient id="background" x1="120" y1="30" x2="1090" y2="630" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#102B4C"/>
-      <stop offset="1" stop-color="#061426"/>
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#0F172A"/>
     </linearGradient>
     <linearGradient id="accent" x1="782" y1="138" x2="1048" y2="470" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#FFAD62"/>
-      <stop offset="1" stop-color="#F47820"/>
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#2563EB"/>
     </linearGradient>
     <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
-      <path d="M42 0H0V42" stroke="#90B2D3" stroke-opacity=".09"/>
+      <path d="M42 0H0V42" stroke="#3B82F6" stroke-opacity=".09"/>
     </pattern>
   </defs>
   <rect width="1200" height="630" fill="url(#background)"/>
   <rect width="1200" height="630" fill="url(#grid)"/>
-  <circle cx="972" cy="312" r="220" stroke="#83B4E2" stroke-opacity=".16" stroke-width="2"/>
-  <circle cx="972" cy="312" r="154" stroke="#FF8A24" stroke-opacity=".25" stroke-width="2" stroke-dasharray="8 12"/>
-  <path d="M835 286 946 202l123 68-22 135-134 24-78-90Z" stroke="#6D9CC8" stroke-opacity=".75" stroke-width="3"/>
-  <path d="m835 286 78 53 134-69M913 339l-22 90m22-90 134 66" stroke="#6D9CC8" stroke-opacity=".7" stroke-width="3"/>
-  <circle cx="835" cy="286" r="13" fill="#FF8A24"/>
-  <circle cx="946" cy="202" r="13" fill="#65A8E3"/>
-  <circle cx="1069" cy="270" r="13" fill="#65A8E3"/>
-  <circle cx="1047" cy="405" r="13" fill="#FF8A24"/>
-  <circle cx="913" cy="429" r="13" fill="#65A8E3"/>
-  <circle cx="913" cy="339" r="59" fill="#0C2340" stroke="url(#accent)" stroke-width="4"/>
-  <path d="M913 306 941 317v19c0 19-12 30-28 37-16-7-28-18-28-37v-19l28-11Z" fill="#183B60" stroke="#FFAD62" stroke-width="3"/>
-  <path d="m902 336 8 8 16-18" stroke="#FFAD62" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="109" cy="107" r="29" fill="#0A2342" stroke="#FF7A00" stroke-width="2"/>
-  <path d="m109 107-16-14m16 14 18-16m-18 16 16 18" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
-  <circle cx="109" cy="107" r="6" fill="#FF7A00"/>
+  <circle cx="972" cy="312" r="220" stroke="#3B82F6" stroke-opacity=".16" stroke-width="2"/>
+  <circle cx="972" cy="312" r="154" stroke="#2563EB" stroke-opacity=".35" stroke-width="2" stroke-dasharray="8 12"/>
+  <path d="M835 286 946 202l123 68-22 135-134 24-78-90Z" stroke="#3B82F6" stroke-opacity=".75" stroke-width="3"/>
+  <path d="m835 286 78 53 134-69M913 339l-22 90m22-90 134 66" stroke="#3B82F6" stroke-opacity=".7" stroke-width="3"/>
+  <circle cx="835" cy="286" r="13" fill="#2563EB"/>
+  <circle cx="946" cy="202" r="13" fill="#3B82F6"/>
+  <circle cx="1069" cy="270" r="13" fill="#3B82F6"/>
+  <circle cx="1047" cy="405" r="13" fill="#2563EB"/>
+  <circle cx="913" cy="429" r="13" fill="#3B82F6"/>
+  <circle cx="913" cy="339" r="59" fill="#0F172A" stroke="url(#accent)" stroke-width="4"/>
+  <path d="M913 306 941 317v19c0 19-12 30-28 37-16-7-28-18-28-37v-19l28-11Z" fill="#2563EB" stroke="#3B82F6" stroke-width="3"/>
+  <path d="m902 336 8 8 16-18" stroke="#3B82F6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="109" cy="107" r="29" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <path d="m109 107-16-14m16 14 18-16m-18 16 16 18" stroke="#0F172A" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="109" cy="107" r="6" fill="#2563EB"/>
   <circle cx="92" cy="92" r="4" fill="#FFFFFF"/>
   <circle cx="128" cy="90" r="4" fill="#FFFFFF"/>
   <circle cx="126" cy="126" r="4" fill="#FFFFFF"/>
   <text x="160" y="105" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="26" font-weight="700" letter-spacing="2">ORIACONNECT</text>
-  <text x="162" y="129" fill="#FF9B47" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="5">TECHNOLOGIES</text>
-  <path d="M82 220h54" stroke="#FF8A24" stroke-width="4"/>
+  <text x="162" y="129" fill="#3B82F6" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="5">TECHNOLOGIES</text>
+  <path d="M82 220h54" stroke="#2563EB" stroke-width="4"/>
   <text x="82" y="279" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="47" font-weight="700">Réseaux &amp; infrastructures</text>
   <text x="82" y="342" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="47" font-weight="700">numériques en</text>
-  <text x="82" y="405" fill="#FF9B47" font-family="Arial,sans-serif" font-size="54" font-weight="700">Côte d’Ivoire</text>
-  <text x="84" y="466" fill="#C5D3E1" font-family="Arial,sans-serif" font-size="21">Wi-Fi entreprise · Télécommunications · Cybersécurité</text>
-  <rect x="82" y="526" width="236" height="4" rx="2" fill="#FF8A24"/>
+  <text x="82" y="405" fill="#3B82F6" font-family="Arial,sans-serif" font-size="54" font-weight="700">Côte d’Ivoire</text>
+  <text x="84" y="466" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="21">Wi-Fi entreprise · Télécommunications · Cybersécurité</text>
+  <rect x="82" y="526" width="236" height="4" rx="2" fill="#2563EB"/>
 </svg>

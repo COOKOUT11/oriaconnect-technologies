@@ -118,7 +118,7 @@ export default function Home() {
 
   return (
     <main className="overflow-hidden">
-      <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#07182f]/95 text-white backdrop-blur-md">
+      <header className="fixed inset-x-0 top-0 z-50 border-b border-border/70 bg-background/95 text-primary shadow-sm backdrop-blur-md">
         <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 lg:px-8">
           <a href="#accueil" className="flex items-center gap-3" aria-label="OriaConnect Technologies - Accueil">
             <Image src="/oria-logo.svg" alt="OriaConnect Technologies" width={480} height={96} priority className="h-11 w-[220px] sm:w-[250px]" />
@@ -130,12 +130,12 @@ export default function Home() {
             <a className="nav-link" href="#realisations">Réalisations</a>
             <a className="nav-link" href="#solutions">Solutions</a>
             <a className="nav-link" href="#apropos">À propos</a>
-            <a className="rounded-md bg-[#ff8a24] px-5 py-3 text-[#07182f] transition hover:bg-orange-300" href="/contact">Nous contacter</a>
+            <a className="rounded-md bg-secondary px-5 py-3 font-semibold text-on-primary shadow-sm transition hover:bg-secondary-hover" href="/contact">Nous contacter</a>
           </nav>
 
           <button
             type="button"
-            className="grid h-10 w-10 place-items-center rounded-md border border-white/20 lg:hidden"
+            className="grid h-10 w-10 place-items-center rounded-md border border-border text-primary transition hover:border-secondary hover:text-secondary lg:hidden"
             aria-label="Ouvrir le menu"
             aria-expanded={menuOpen}
             onClick={() => setMenuOpen(!menuOpen)}
@@ -144,68 +144,68 @@ export default function Home() {
           </button>
         </div>
         {menuOpen && (
-          <nav className="border-t border-white/10 bg-[#07182f] px-5 py-5 lg:hidden" aria-label="Navigation mobile">
+          <nav className="border-t border-border bg-background px-5 py-5 text-primary shadow-lg lg:hidden" aria-label="Navigation mobile">
             <div className="mx-auto flex max-w-7xl flex-col gap-4">
               {[["Accueil", "#accueil"], ["Services", "#services"], ["Réalisations", "#realisations"], ["Solutions", "#solutions"], ["À propos", "#apropos"], ["Nous contacter", "/contact"]].map(([label, href]) => (
-                <a key={href} href={href} onClick={() => setMenuOpen(false)} className="border-b border-white/10 pb-3">{label}</a>
+                <a key={href} href={href} onClick={() => setMenuOpen(false)} className="border-b border-border-subtle py-2 transition hover:text-secondary">{label}</a>
               ))}
             </div>
           </nav>
         )}
       </header>
 
-      <section id="accueil" className="relative min-h-[760px] bg-[#07182f] pt-20 text-white lg:min-h-[720px]">
+      <section id="accueil" className="brand-gradient relative min-h-[760px] pt-20 text-on-primary lg:min-h-[720px]">
         <div className="hero-grid absolute inset-0 opacity-25" />
-        <div className="absolute right-[-12%] top-20 h-[580px] w-[580px] rounded-full bg-blue-500/10 blur-3xl" />
+        <div className="absolute right-[-12%] top-20 h-[580px] w-[580px] rounded-full bg-secondary/20 blur-3xl" />
         <div className="relative mx-auto grid min-h-[640px] max-w-7xl items-center gap-10 px-5 py-16 lg:grid-cols-[1.05fr_.95fr] lg:px-8">
           <div className="max-w-2xl">
-            <div className="mb-7 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.24em] text-orange-400">
-              <span className="h-px w-10 bg-orange-400" /> OriaConnect Technologies
+            <div className="mb-7 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.24em] text-on-primary">
+              <span className="h-px w-10 bg-secondary" /> OriaConnect Technologies
             </div>
             <h1 className="max-w-[760px] text-4xl font-bold leading-[1.08] tracking-tight sm:text-6xl lg:text-[64px]">
               Des infrastructures réseau fiables pour les{" "}
-              <span className="text-[#ff8a24]">entreprises modernes</span>
+              <span className="text-on-primary">entreprises modernes</span>
             </h1>
-            <p className="mt-7 max-w-xl text-lg leading-8 text-slate-300">
+            <p className="mt-7 max-w-xl text-lg leading-8 text-muted-inverse">
               Wi‑Fi professionnel, télécommunications, cybersécurité et intégration réseau.
             </p>
             <div className="mt-9 flex flex-col gap-4 sm:flex-row">
-              <a href="/contact" className="rounded-md bg-[#ff8a24] px-7 py-4 text-center text-sm font-bold text-[#07182f] transition hover:-translate-y-0.5 hover:bg-orange-300">Demander un devis</a>
-              <a href="/contact" className="rounded-md border border-white/25 px-7 py-4 text-center text-sm font-bold transition hover:border-orange-400 hover:text-orange-400">Nous contacter</a>
+              <a href="/contact" className="rounded-md bg-secondary px-7 py-4 text-center text-sm font-bold text-on-primary shadow-lg shadow-primary/20 transition hover:-translate-y-0.5 hover:bg-secondary-hover">Demander un devis</a>
+              <a href="/contact" className="rounded-md border border-on-primary/30 px-7 py-4 text-center text-sm font-bold transition hover:border-focus hover:text-on-primary">Nous contacter</a>
             </div>
           </div>
 
           <div className="relative hidden h-[520px] items-center justify-center lg:flex" aria-label="Illustration moderne d'une infrastructure réseau connectée">
-            <div className="absolute h-[390px] w-[390px] rounded-full border border-blue-400/20" />
-            <div className="absolute h-[300px] w-[300px] rounded-full border border-dashed border-orange-400/25" />
+            <div className="absolute h-[390px] w-[390px] rounded-full border border-focus/20" />
+            <div className="absolute h-[300px] w-[300px] rounded-full border border-dashed border-secondary/40" />
             <Image
               src="/oria-network.svg"
               alt="Infrastructure réseau moderne et sécurisée"
               width={620}
               height={520}
               priority
-              className="relative z-10 h-auto w-full max-w-[620px] drop-shadow-[0_30px_60px_rgba(0,0,0,0.35)]"
+              className="relative z-10 h-auto w-full max-w-[620px] drop-shadow-2xl"
             />
           </div>
         </div>
       </section>
 
-      <section id="services" className="bg-white py-24">
+      <section id="services" className="bg-background py-24">
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
           <div className="mb-14 flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <div>
               <p className="section-label">Nos expertises</p>
-              <h2 className="mt-3 text-3xl font-bold text-[#07182f] sm:text-4xl">Des solutions pour chaque besoin</h2>
+              <h2 className="mt-3 text-3xl font-bold text-primary sm:text-4xl">Des solutions pour chaque besoin</h2>
             </div>
-            <p className="max-w-md text-sm leading-7 text-slate-500">Du conseil au maintien en condition opérationnelle, nous bâtissons une infrastructure fiable et prête pour demain.</p>
+            <p className="max-w-md text-sm leading-7 text-muted">Du conseil au maintien en condition opérationnelle, nous bâtissons une infrastructure fiable et prête pour demain.</p>
           </div>
-          <div className="grid gap-px overflow-hidden rounded-lg border border-slate-200 bg-slate-200 md:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-px overflow-hidden rounded-xl border border-border-subtle bg-border-subtle md:grid-cols-2 lg:grid-cols-3">
             {services.map((service) => (
-              <article key={service.title} className="group flex min-h-[340px] flex-col bg-white p-8 transition duration-300 hover:-translate-y-1 hover:bg-[#07182f] hover:shadow-[0_24px_50px_rgba(7,24,47,.16)] sm:p-10">
-                <div className="mb-7 grid h-12 w-12 place-items-center rounded-md bg-orange-50 text-[#ed7b1f] transition group-hover:bg-[#ff8a24] group-hover:text-[#07182f] [&>svg]:h-7 [&>svg]:w-7">{service.icon}</div>
-                <h3 className="text-lg font-bold text-[#07182f] transition group-hover:text-white">{service.title}</h3>
-                <p className="mt-3 text-sm leading-7 text-slate-500 transition group-hover:text-slate-300">{service.text}</p>
-                <a href="/contact" className="mt-auto flex items-center gap-2 pt-6 text-sm font-bold text-[#ed7b1f] transition group-hover:text-[#ff9b47]">
+              <article key={service.title} className="group flex min-h-[340px] flex-col bg-background p-8 transition duration-300 hover:-translate-y-1 hover:bg-primary hover:shadow-xl sm:p-10">
+                <div className="mb-7 grid h-12 w-12 place-items-center rounded-lg border border-secondary/20 bg-secondary-soft text-secondary transition group-hover:border-secondary group-hover:bg-secondary group-hover:text-on-primary [&>svg]:h-7 [&>svg]:w-7">{service.icon}</div>
+                <h3 className="text-lg font-bold text-primary transition group-hover:text-on-primary">{service.title}</h3>
+                <p className="mt-3 text-sm leading-7 text-muted transition group-hover:text-muted-inverse">{service.text}</p>
+                <a href="/contact" className="mt-auto flex items-center gap-2 pt-6 text-sm font-bold text-secondary transition group-hover:text-on-primary">
                   En savoir plus
                   <svg viewBox="0 0 20 20" className="h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
                     <path d="M4 10h12M11 5l5 5-5 5" />
@@ -217,16 +217,16 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="bg-[#07182f] py-24 text-white">
+      <section className="bg-surface py-24 text-primary">
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
           <div className="mb-14 flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <div>
-              <p className="section-label text-orange-400">Pourquoi nous choisir</p>
+              <p className="section-label">Pourquoi nous choisir</p>
               <h2 className="mt-3 max-w-xl text-3xl font-bold sm:text-4xl">
                 La confiance se construit sur des engagements forts
               </h2>
             </div>
-            <p className="max-w-md text-sm leading-7 text-slate-300">
+            <p className="max-w-md text-sm leading-7 text-muted">
               Nous associons exigence technique, accompagnement humain et vision durable pour sécuriser vos projets.
             </p>
           </div>
@@ -235,40 +235,40 @@ export default function Home() {
             {advantages.map((advantage, index) => (
               <article
                 key={advantage.title}
-                className="group relative overflow-hidden rounded-xl border border-white/10 bg-[#0b203d] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#ff8a24]/60 hover:bg-[#0d2a4b]"
+                className="group relative overflow-hidden rounded-xl border border-border-subtle bg-background p-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-secondary/50 hover:shadow-xl"
               >
-                <span className="absolute right-5 top-4 text-5xl font-bold text-white/[0.035]">
+                <span className="absolute right-5 top-4 text-5xl font-bold text-primary/5">
                   {String(index + 1).padStart(2, "0")}
                 </span>
-                <div className="grid h-12 w-12 place-items-center rounded-lg border border-[#ff8a24]/30 bg-[#ff8a24]/10 text-[#ff9b47] transition group-hover:border-[#ff8a24] group-hover:bg-[#ff8a24] group-hover:text-[#07182f] [&>svg]:h-6 [&>svg]:w-6">
+                <div className="grid h-12 w-12 place-items-center rounded-lg border border-secondary/20 bg-secondary-soft text-secondary transition group-hover:border-secondary group-hover:bg-secondary group-hover:text-on-primary [&>svg]:h-6 [&>svg]:w-6">
                   {advantage.icon}
                 </div>
-                <h3 className="mt-6 text-lg font-bold">{advantage.title}</h3>
-                <p className="mt-3 text-sm leading-7 text-slate-300">{advantage.text}</p>
+                <h3 className="mt-6 text-lg font-bold text-primary">{advantage.title}</h3>
+                <p className="mt-3 text-sm leading-7 text-muted">{advantage.text}</p>
               </article>
             ))}
           </div>
         </div>
       </section>
 
-      <section id="realisations" className="bg-white py-24">
+      <section id="realisations" className="bg-background py-24">
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
           <div className="mb-12 flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <div>
               <p className="section-label">Réalisations</p>
-              <h2 className="mt-3 max-w-2xl text-3xl font-bold text-[#07182f] sm:text-4xl">
+              <h2 className="mt-3 max-w-2xl text-3xl font-bold text-primary sm:text-4xl">
                 Des projets concrets, des infrastructures durables
               </h2>
             </div>
-            <p className="max-w-md text-sm leading-7 text-slate-500">
+            <p className="max-w-md text-sm leading-7 text-muted">
               Quelques exemples de projets d’intégration réseau et de sécurité conçus pour les besoins des entreprises.
             </p>
           </div>
 
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {projects.map((project) => (
-              <article key={project.title} className="group overflow-hidden rounded-xl border border-slate-200 bg-white transition duration-300 hover:-translate-y-1 hover:border-orange-200 hover:shadow-[0_24px_50px_rgba(7,24,47,.12)]">
-                <div className="relative aspect-[4/3] overflow-hidden bg-[#07182f]">
+              <article key={project.title} className="group overflow-hidden rounded-xl border border-border-subtle bg-background shadow-sm transition duration-300 hover:-translate-y-1 hover:border-secondary/50 hover:shadow-xl">
+                <div className="relative aspect-[4/3] overflow-hidden bg-primary">
                   <Image
                     src={project.image}
                     alt={project.alt}
@@ -276,72 +276,72 @@ export default function Home() {
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                     className="object-cover transition duration-500 group-hover:scale-105"
                   />
-                  <span className="absolute left-4 top-4 rounded-full border border-white/15 bg-[#07182f]/80 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.12em] text-orange-300 backdrop-blur">
+                  <span className="absolute left-4 top-4 rounded-full border border-on-primary/20 bg-primary/90 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.12em] text-on-primary backdrop-blur">
                     {project.category}
                   </span>
                 </div>
                 <div className="p-5">
-                  <h3 className="min-h-12 text-base font-bold leading-6 text-[#07182f]">{project.title}</h3>
-                  <div className="mt-5 flex items-center justify-between border-t border-slate-100 pt-4">
-                    <span className="text-2xl font-bold tracking-tight text-[#ed7b1f]">{project.stat}</span>
-                    <span className="max-w-24 text-right text-xs leading-5 text-slate-500">{project.statLabel}</span>
+                  <h3 className="min-h-12 text-base font-bold leading-6 text-primary">{project.title}</h3>
+                  <div className="mt-5 flex items-center justify-between border-t border-border-subtle pt-4">
+                    <span className="text-2xl font-bold tracking-tight text-secondary">{project.stat}</span>
+                    <span className="max-w-24 text-right text-xs leading-5 text-muted">{project.statLabel}</span>
                   </div>
                 </div>
               </article>
             ))}
           </div>
-          <p className="mt-5 text-xs text-slate-400">
+          <p className="mt-5 text-xs text-muted">
             Les indicateurs présentés sont des exemples illustratifs de périmètres projet.
           </p>
         </div>
       </section>
 
-      <section id="apropos" className="bg-[#f4f7fb] py-24">
+      <section id="apropos" className="bg-surface py-24">
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
           <div className="max-w-3xl">
             <p className="section-label">À propos d’OriaConnect</p>
-            <h2 className="mt-3 text-3xl font-bold leading-tight text-[#07182f] sm:text-4xl">
+            <h2 className="mt-3 text-3xl font-bold leading-tight text-primary sm:text-4xl">
               L’expertise au service de votre croissance
             </h2>
-            <p className="mt-5 max-w-2xl leading-7 text-slate-600">
+            <p className="mt-5 max-w-2xl leading-7 text-muted">
               Nous concevons des environnements numériques fiables pour permettre aux entreprises
               de rester connectées, protégées et performantes.
             </p>
           </div>
 
           <div className="mt-12 grid gap-6 lg:grid-cols-2">
-            <article className="relative overflow-hidden rounded-2xl bg-[#07182f] p-8 text-white sm:p-10">
-              <div className="absolute -right-16 -top-16 h-48 w-48 rounded-full border border-orange-400/15" />
+            <article className="relative overflow-hidden rounded-2xl bg-primary p-8 text-on-primary shadow-lg sm:p-10">
+              <div className="absolute -right-16 -top-16 h-48 w-48 rounded-full border border-focus/15" />
               <div className="relative">
-                <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#ff8a24]">Notre mission</span>
+                <span className="text-xs font-bold uppercase tracking-[0.2em] text-on-primary">Notre mission</span>
                 <h3 className="mt-4 text-2xl font-bold">Connecter les entreprises</h3>
-                <p className="mt-5 max-w-md text-base leading-8 text-slate-300">
+                <p className="mt-5 max-w-md text-base leading-8 text-muted-inverse">
                   Connecter les entreprises grâce à des infrastructures fiables, sécurisées et performantes.
                 </p>
               </div>
             </article>
 
-            <article className="relative overflow-hidden rounded-2xl border border-slate-200 bg-white p-8 sm:p-10">
-              <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#ed7b1f]">Notre vision</span>
-              <h3 className="mt-4 text-2xl font-bold text-[#07182f]">Bâtir l’avenir numérique</h3>
-              <p className="mt-5 max-w-md leading-8 text-slate-600">
+            <article className="relative overflow-hidden rounded-2xl border border-border-subtle bg-background p-8 shadow-sm sm:p-10">
+              <span className="text-xs font-bold uppercase tracking-[0.2em] text-secondary">Notre vision</span>
+              <h3 className="mt-4 text-2xl font-bold text-primary">Bâtir l’avenir numérique</h3>
+              <p className="mt-5 max-w-md leading-8 text-muted">
                 Devenir un acteur majeur de l’intégration réseau et des télécommunications en Afrique de l’Ouest.
               </p>
             </article>
           </div>
 
           <div className="mt-6">
-            <p className="mb-5 text-xs font-bold uppercase tracking-[0.2em] text-[#07182f]/60">Nos valeurs</p>
-            <div className="grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-slate-200 bg-slate-200 md:grid-cols-4">
+            <p className="mb-5 text-xs font-bold uppercase tracking-[0.2em] text-muted">Nos valeurs</p>
+            <div className="grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-border-subtle bg-border-subtle md:grid-cols-4">
               {[
                 ["01", "Excellence"],
                 ["02", "Innovation"],
                 ["03", "Sécurité"],
                 ["04", "Satisfaction client"],
               ].map(([number, value]) => (
-                <article key={value} className="group bg-white px-5 py-7 transition hover:bg-[#ff8a24] sm:px-7">
-                  <span className="text-xs font-bold text-[#ed7b1f] transition group-hover:text-[#07182f]/70">{number}</span>
-                  <h3 className="mt-3 text-base font-bold text-[#07182f]">{value}</h3>
+                <article key={value} className="group bg-background px-5 py-7 transition hover:bg-secondary sm:px-7">
+                  <span className="text-xs font-bold text-secondary transition group-hover:text-on-primary/70">{number}</span>
+                  <h3 className="mt-3 text-base font-bold text-primary transition group-hover:text-on-primary">{value}</h3>
                 </article>
               ))}
             </div>
@@ -349,25 +349,25 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="solutions" className="bg-white py-24">
+      <section id="solutions" className="bg-background py-24">
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
-          <div className="grid overflow-hidden rounded-2xl bg-[#07182f] lg:grid-cols-[1fr_.8fr]">
-            <div className="p-8 text-white sm:p-12 lg:p-16">
-              <p className="section-label text-orange-400">Nos solutions</p>
+          <div className="grid overflow-hidden rounded-2xl bg-primary shadow-xl lg:grid-cols-[1fr_.8fr]">
+            <div className="p-8 text-on-primary sm:p-12 lg:p-16">
+              <p className="section-label section-label-inverse">Nos solutions</p>
               <h2 className="mt-4 max-w-xl text-3xl font-bold sm:text-4xl">Une infrastructure connectée, sécurisée et évolutive</h2>
-              <ul className="mt-8 grid gap-4 text-sm text-slate-300 sm:grid-cols-2">
+              <ul className="mt-8 grid gap-4 text-sm text-muted-inverse sm:grid-cols-2">
                 {["Audit et conseil", "Installation professionnelle", "Supervision & maintenance", "Formation des équipes"].map((item) => (
-                  <li key={item} className="flex items-center gap-3"><span className="grid h-5 w-5 place-items-center rounded-full bg-[#ff8a24] text-[#07182f]">✓</span>{item}</li>
+                  <li key={item} className="flex items-center gap-3"><span className="grid h-5 w-5 place-items-center rounded-full bg-secondary text-on-primary">✓</span>{item}</li>
                 ))}
               </ul>
             </div>
-            <div className="relative min-h-[300px] border-l border-white/10 bg-[#0b203d]">
-              <div className="absolute inset-0 opacity-40 [background-image:linear-gradient(rgba(255,255,255,.08)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.08)_1px,transparent_1px)] [background-size:32px_32px]" />
-              <div className="absolute inset-10 rounded-xl border border-orange-400/20 bg-[#07182f]/80 p-7 shadow-2xl">
-                <div className="flex items-center justify-between"><span className="text-xs font-bold text-slate-400">ÉTAT DU RÉSEAU</span><span className="h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_12px_#34d399]" /></div>
+            <div className="relative min-h-[300px] border-l border-on-primary/10 bg-primary-hover">
+              <div className="solution-grid absolute inset-0 opacity-50" />
+              <div className="absolute inset-10 rounded-xl border border-focus/20 bg-primary/90 p-7 shadow-2xl">
+                <div className="flex items-center justify-between"><span className="text-xs font-bold text-muted-inverse">ÉTAT DU RÉSEAU</span><span className="h-2 w-2 rounded-full bg-secondary shadow-lg" /></div>
                 <div className="mt-8 space-y-5">
                   {[["Disponibilité", "99.9%"], ["Sécurité", "Active"], ["Performance", "Optimale"]].map(([label, value]) => (
-                    <div key={label} className="flex items-end justify-between border-b border-white/10 pb-3"><span className="text-sm text-slate-400">{label}</span><span className="text-sm font-bold text-white">{value}</span></div>
+                    <div key={label} className="flex items-end justify-between border-b border-on-primary/10 pb-3"><span className="text-sm text-muted-inverse">{label}</span><span className="text-sm font-bold text-on-primary">{value}</span></div>
                   ))}
                 </div>
               </div>
@@ -376,28 +376,28 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="contact" className="bg-[#ff8a24] py-16">
+      <section id="contact" className="brand-gradient py-16 text-on-primary">
         <div className="mx-auto flex max-w-7xl flex-col gap-8 px-5 md:flex-row md:items-center md:justify-between lg:px-8">
           <div>
-            <p className="text-sm font-bold uppercase tracking-[0.18em] text-[#07182f]/70">Votre projet commence ici</p>
-            <h2 className="mt-2 text-3xl font-bold text-[#07182f] sm:text-4xl">Construisons une infrastructure fiable ensemble.</h2>
+            <p className="text-sm font-bold uppercase tracking-[0.18em] text-on-primary">Votre projet commence ici</p>
+            <h2 className="mt-2 text-3xl font-bold text-on-primary sm:text-4xl">Construisons une infrastructure fiable ensemble.</h2>
           </div>
-          <a href="/contact" className="shrink-0 rounded-md bg-[#07182f] px-7 py-4 text-center text-sm font-bold text-white transition hover:-translate-y-0.5 hover:bg-[#102947]">Contactez-nous</a>
+          <a href="/contact" className="shrink-0 rounded-md bg-primary px-7 py-4 text-center text-sm font-bold text-on-primary shadow-lg transition hover:-translate-y-0.5 hover:bg-primary-hover">Contactez-nous</a>
         </div>
       </section>
 
-      <footer className="bg-[#061426] text-white">
+      <footer className="bg-primary text-on-primary">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 py-14 md:grid-cols-[1.5fr_1fr_1fr] lg:px-8">
           <div>
             <a href="#accueil" aria-label="OriaConnect Technologies - Accueil">
-              <Image src="/oria-logo.svg" alt="OriaConnect Technologies" width={480} height={96} className="h-11 w-[220px]" />
+              <Image src="/oria-logo-inverse.svg" alt="OriaConnect Technologies" width={480} height={96} className="h-11 w-[220px]" />
             </a>
-            <p className="mt-5 max-w-sm text-sm leading-7 text-slate-400">Ingénierie réseau, télécommunications et sécurité numérique pour accompagner la croissance des entreprises.</p>
+            <p className="mt-5 max-w-sm text-sm leading-7 text-muted-inverse">Ingénierie réseau, télécommunications et sécurité numérique pour accompagner la croissance des entreprises.</p>
           </div>
-          <div><h3 className="text-sm font-bold">Navigation</h3><div className="mt-5 flex flex-col gap-3 text-sm text-slate-400"><a href="#services">Services</a><a href="#solutions">Solutions</a><a href="#apropos">À propos</a></div></div>
-          <div><h3 className="text-sm font-bold">Contact</h3><div className="mt-5 space-y-3 text-sm text-slate-400"><p>contact@oriaconnect.com</p><p>Partout en Afrique</p></div></div>
+          <div><h3 className="text-sm font-bold">Navigation</h3><div className="mt-5 flex flex-col gap-3 text-sm text-muted-inverse"><a className="transition hover:text-on-primary" href="#services">Services</a><a className="transition hover:text-on-primary" href="#solutions">Solutions</a><a className="transition hover:text-on-primary" href="#apropos">À propos</a></div></div>
+          <div><h3 className="text-sm font-bold">Contact</h3><div className="mt-5 space-y-3 text-sm text-muted-inverse"><p>contact@oriaconnect.com</p><p>Partout en Afrique</p></div></div>
         </div>
-        <div className="border-t border-white/10"><div className="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-5 text-xs text-slate-500 sm:flex-row sm:justify-between lg:px-8"><p>© 2026 OriaConnect Technologies. Tous droits réservés.</p><p>Conçu pour connecter l’avenir.</p></div></div>
+        <div className="border-t border-on-primary/10"><div className="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-5 text-xs text-muted-inverse sm:flex-row sm:justify-between lg:px-8"><p>© 2026 OriaConnect Technologies. Tous droits réservés.</p><p>Conçu pour connecter l’avenir.</p></div></div>
       </footer>
     </main>
   );
