@@ -18,11 +18,8 @@
   <circle cx="603" cy="235" r="13" fill="#2563EB" stroke="#FFFFFF" stroke-width="4"/>
   <path d="M603 235v-86m0 0-31 31m31-31 31 31" stroke="#3B82F6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="492" y="90" width="227" height="112" rx="14" fill="#0F172A" stroke="#2563EB" stroke-width="2"/>
-  <text x="516" y="122" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">FIBRE OPTIQUE</text>
-  <text x="516" y="163" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="28" font-weight="700">10 Gb/s</text>
   <circle cx="681" cy="120" r="5" fill="#3B82F6"/>
   <path d="M516 178h177" stroke="#2563EB"/>
   <rect x="52" y="48" width="188" height="54" rx="12" fill="#0F172A" stroke="#2563EB"/>
   <circle cx="78" cy="75" r="7" fill="#3B82F6"/>
-  <text x="96" y="80" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1">FIBRE OPTIQUE</text>
 </svg>

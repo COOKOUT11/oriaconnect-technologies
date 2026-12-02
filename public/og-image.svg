@@ -32,12 +32,6 @@
   <circle cx="92" cy="92" r="4" fill="#FFFFFF"/>
   <circle cx="128" cy="90" r="4" fill="#FFFFFF"/>
   <circle cx="126" cy="126" r="4" fill="#FFFFFF"/>
-  <text x="160" y="105" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="26" font-weight="700" letter-spacing="2">ORIACONNECT</text>
-  <text x="162" y="129" fill="#3B82F6" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="5">TECHNOLOGIES</text>
   <path d="M82 220h54" stroke="#2563EB" stroke-width="4"/>
-  <text x="82" y="279" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="47" font-weight="700">Réseaux &amp; infrastructures</text>
-  <text x="82" y="342" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="47" font-weight="700">numériques en</text>
-  <text x="82" y="405" fill="#3B82F6" font-family="Arial,sans-serif" font-size="54" font-weight="700">Côte d’Ivoire</text>
-  <text x="84" y="466" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="21">Wi-Fi entreprise · Télécommunications · Cybersécurité</text>
   <rect x="82" y="526" width="236" height="4" rx="2" fill="#2563EB"/>
 </svg>

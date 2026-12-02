@@ -1,0 +1,253 @@
+{
+  "metadata": {
+    "title": "OriaConnect Technologies | Networks in Côte d’Ivoire",
+    "description": "OriaConnect Technologies designs reliable network, Wi-Fi, telecom and cybersecurity infrastructure in Côte d’Ivoire.",
+    "openGraphTitle": "OriaConnect Technologies | Networks in Côte d’Ivoire",
+    "openGraphDescription": "Computer networks, enterprise Wi-Fi, telecommunications, fiber optics and cybersecurity in Côte d’Ivoire.",
+    "keywords": [
+      "Computer networks",
+      "Enterprise Wi-Fi",
+      "Telecommunications",
+      "Fiber optics",
+      "Cybersecurity",
+      "Côte d'Ivoire",
+      "Network integration",
+      "Abidjan"
+    ],
+    "contactTitle": "Contact | OriaConnect Technologies",
+    "contactDescription": "Contact OriaConnect Technologies for network, Wi-Fi, telecommunications and cybersecurity projects in Côte d’Ivoire.",
+    "contactOpenGraphTitle": "Contact | OriaConnect Technologies",
+    "contactOpenGraphDescription": "Let’s talk about your network, enterprise Wi-Fi, telecommunications, fiber-optics and cybersecurity projects in Abidjan.",
+    "openGraphImageAlt": "OriaConnect Technologies — Networks and digital infrastructure in Côte d’Ivoire"
+  },
+  "common": {
+    "brand": "OriaConnect Technologies",
+    "email": "contact@oriaconnect.com",
+    "phone": "+225 07 07 10 56 48",
+    "required": "*",
+    "emptyValue": "Not provided",
+    "year": 2026,
+    "copyrightSymbol": "©"
+  },
+  "navigation": {
+    "main": "Main navigation",
+    "home": "Home",
+    "services": "Services",
+    "solutions": "Solutions",
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact",
+    "language": "Language",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "languageFlags": {
+      "fr": "🇫🇷",
+      "en": "🇺🇸"
+    },
+    "languageNames": {
+      "fr": "Français",
+      "en": "English (US)"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "OriaConnect Technologies",
+      "title": "Reliable network infrastructures for modern businesses",
+      "description": "OriaConnect Technologies designs, deploys and secures your Wi‑Fi, telecommunications and cybersecurity infrastructure.",
+      "quote": "Request a quote",
+      "contact": "Contact us",
+      "networkImageAlt": "Modern and secure network infrastructure"
+    },
+    "services": {
+      "eyebrow": "Our expertise",
+      "title": "Solutions for every need",
+      "description": "From consulting to ongoing operations, we build reliable infrastructure that is ready for tomorrow.",
+      "more": "Learn more",
+      "items": [
+        {
+          "title": "Computer Networks",
+          "description": "Design and deployment of high-performance, scalable and secure LAN infrastructure."
+        },
+        {
+          "title": "Enterprise Wi-Fi",
+          "description": "Optimized Wi-Fi coverage, centralized management and access control for your teams."
+        },
+        {
+          "title": "Telecommunications",
+          "description": "Interconnections, IP telephony and unified communications tailored to your business."
+        },
+        {
+          "title": "Fiber Optics",
+          "description": "Structured cabling, connectivity and building preparation for high-speed broadband."
+        },
+        {
+          "title": "Cybersecurity",
+          "description": "Proactive protection for your equipment, data and access against digital threats."
+        },
+        {
+          "title": "IP Video Surveillance",
+          "description": "High-definition surveillance, remote monitoring and secure recording systems."
+        }
+      ]
+    },
+    "reasons": {
+      "eyebrow": "Why choose us",
+      "title": "Trust is built on strong commitments",
+      "description": "We combine technical excellence, human support and a long-term vision to secure your projects.",
+      "items": [
+        {
+          "title": "Technical expertise",
+          "description": "Qualified teams with expertise in network, telecom and security architectures."
+        },
+        {
+          "title": "Certified solutions",
+          "description": "Reliable equipment and proven processes that meet professional standards."
+        },
+        {
+          "title": "Responsive support",
+          "description": "Our support team is ready to diagnose and resolve incidents quickly."
+        },
+        {
+          "title": "Modern technologies",
+          "description": "Scalable solutions designed with high-performance technologies."
+        },
+        {
+          "title": "Advanced security",
+          "description": "Layered protection for your networks, data, users and equipment."
+        },
+        {
+          "title": "Availability",
+          "description": "Monitored infrastructure to ensure service continuity and performance."
+        }
+      ]
+    },
+    "projects": {
+      "eyebrow": "Projects",
+      "title": "Real projects, lasting infrastructure",
+      "description": "Examples of network integration and security projects designed for business needs.",
+      "disclaimer": "The figures shown are illustrative examples of project scope.",
+      "items": [
+        {
+          "title": "Business Wi-Fi deployment",
+          "category": "Connectivity",
+          "image": "project-wifi.svg",
+          "alt": "Illustration of a business Wi-Fi network in an office",
+          "stat": "12 zones",
+          "statLabel": "Wi-Fi coverage"
+        },
+        {
+          "title": "Fiber-optic installation",
+          "category": "High-speed broadband",
+          "image": "project-fiber.svg",
+          "alt": "Illustration of a fiber-optic installation and connection",
+          "stat": "3.2 km",
+          "statLabel": "of fiber deployed"
+        },
+        {
+          "title": "Multi-site network",
+          "category": "Interconnection",
+          "image": "project-multisite.svg",
+          "alt": "Illustration of multiple sites connected by a secure network",
+          "stat": "5 sites",
+          "statLabel": "interconnected"
+        },
+        {
+          "title": "Firewall deployment",
+          "category": "Cybersecurity",
+          "image": "project-firewall.svg",
+          "alt": "Illustration of a firewall protecting IT infrastructure",
+          "stat": "24/7",
+          "statLabel": "network protection"
+        }
+      ]
+    },
+    "about": {
+      "eyebrow": "About OriaConnect",
+      "title": "Expertise that supports your growth",
+      "description": "We design reliable digital environments that help businesses stay connected, protected and productive.",
+      "missionLabel": "Our mission",
+      "missionTitle": "Connecting businesses",
+      "missionDescription": "Connecting businesses with reliable, secure and high-performance infrastructure.",
+      "visionLabel": "Our vision",
+      "visionTitle": "Building the digital future",
+      "visionDescription": "To become a leading network integration and telecommunications provider in West Africa.",
+      "valuesLabel": "Our values",
+      "values": ["Excellence", "Innovation", "Security", "Customer satisfaction"]
+    },
+    "solutions": {
+      "eyebrow": "Our solutions",
+      "title": "Connected, secure and scalable infrastructure",
+      "items": [
+        "Assessment and consulting",
+        "Professional installation",
+        "Monitoring and maintenance",
+        "Team training"
+      ],
+      "statusTitle": "NETWORK STATUS",
+      "availability": "Availability",
+      "availabilityValue": "99.9%",
+      "security": "Security",
+      "securityStatus": "Active",
+      "performance": "Performance",
+      "performanceStatus": "Optimal"
+    },
+    "cta": {
+      "eyebrow": "Your project starts here",
+      "title": "Let’s build reliable infrastructure together.",
+      "button": "Get in touch"
+    },
+    "footer": {
+      "description": "Network engineering, telecommunications and digital security to support business growth.",
+      "companyInfo": "Company Information",
+      "quickLinks": "Quick Links",
+      "services": "Services",
+      "contact": "Contact",
+      "socialNetworks": "Social Networks",
+      "copyright": "All rights reserved.",
+      "tagline": "Connecting the future."
+    }
+  },
+  "contact": {
+    "eyebrow": "Let’s talk about your project",
+    "title": "Let’s build your next connection together.",
+    "description": "Our team is ready to discuss your networking, telecommunications and security needs.",
+    "formTitle": "Send us a message",
+    "formDescription": "Tell us what you need and we will get back to you as soon as possible.",
+    "name": "Full name",
+    "namePlaceholder": "Your name",
+    "company": "Company",
+    "companyPlaceholder": "Your company name",
+    "email": "Email address",
+    "emailPlaceholder": "you@company.com",
+    "phone": "Phone",
+    "phonePlaceholder": "+225 00 00 00 00 00",
+    "subject": "What can we help you with?",
+    "subjectOptions": [
+      "Request a quote",
+      "Computer networks",
+      "Enterprise Wi-Fi",
+      "Fiber optics",
+      "Cybersecurity",
+      "Other request"
+    ],
+    "message": "Your message",
+    "messagePlaceholder": "Tell us about your project...",
+    "send": "Send my request",
+    "requiredNote": "Your email application will open to send your request.",
+    "contactTitle": "Contact details",
+    "contactSubtitle": "Let’s stay in touch",
+    "telephoneLabel": "Phone",
+    "emailLabel": "Email",
+    "addressLabel": "Address",
+    "address": "Abidjan, Côte d’Ivoire",
+    "findUs": "Find us",
+    "mapLink": "Open map",
+    "mapTitle": "Google Map centered on Abidjan, Côte d’Ivoire",
+    "backHome": "Back to home"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you’re looking for doesn’t exist or has been moved.",
+    "backHome": "Back to home"
+  }
+}

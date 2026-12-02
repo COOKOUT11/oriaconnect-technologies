@@ -1,0 +1,253 @@
+{
+  "metadata": {
+    "title": "OriaConnect Technologies | Réseaux en Côte d’Ivoire",
+    "description": "OriaConnect Technologies conçoit des infrastructures réseau, Wi-Fi, télécoms et cybersécurité fiables en Côte d’Ivoire.",
+    "openGraphTitle": "OriaConnect Technologies | Réseaux en Côte d’Ivoire",
+    "openGraphDescription": "Réseaux informatiques, Wi-Fi professionnel, télécommunications, fibre optique et cybersécurité en Côte d’Ivoire.",
+    "keywords": [
+      "Réseaux informatiques",
+      "Wi-Fi entreprise",
+      "Télécommunications",
+      "Fibre optique",
+      "Cybersécurité",
+      "Côte d'Ivoire",
+      "intégration réseau",
+      "Abidjan"
+    ],
+    "contactTitle": "Contact | OriaConnect Technologies",
+    "contactDescription": "Contactez OriaConnect Technologies pour vos projets réseau, Wi-Fi, télécommunications et cybersécurité en Côte d’Ivoire.",
+    "contactOpenGraphTitle": "Contact | OriaConnect Technologies",
+    "contactOpenGraphDescription": "Parlons de vos projets réseau, Wi-Fi professionnel, télécommunications, fibre optique et cybersécurité à Abidjan.",
+    "openGraphImageAlt": "OriaConnect Technologies — Réseaux et infrastructures numériques en Côte d’Ivoire"
+  },
+  "common": {
+    "brand": "OriaConnect Technologies",
+    "email": "contact@oriaconnect.com",
+    "phone": "+225 07 07 10 56 48",
+    "required": "*",
+    "emptyValue": "Non renseigné",
+    "year": 2026,
+    "copyrightSymbol": "©"
+  },
+  "navigation": {
+    "main": "Navigation principale",
+    "home": "Accueil",
+    "services": "Services",
+    "solutions": "Solutions",
+    "about": "À propos",
+    "projects": "Réalisations",
+    "contact": "Contact",
+    "language": "Langue",
+    "menuOpen": "Ouvrir le menu",
+    "menuClose": "Fermer le menu",
+    "languageFlags": {
+      "fr": "🇫🇷",
+      "en": "🇺🇸"
+    },
+    "languageNames": {
+      "fr": "Français",
+      "en": "English (US)"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "OriaConnect Technologies",
+      "title": "Des infrastructures réseau fiables pour les entreprises modernes",
+      "description": "OriaConnect Technologies conçoit, déploie et sécurise vos infrastructures Wi‑Fi, télécommunications et cybersécurité.",
+      "quote": "Demander un devis",
+      "contact": "Nous contacter",
+      "networkImageAlt": "Infrastructure réseau moderne et sécurisée"
+    },
+    "services": {
+      "eyebrow": "Nos expertises",
+      "title": "Des solutions pour chaque besoin",
+      "description": "Du conseil au maintien en condition opérationnelle, nous bâtissons une infrastructure fiable et prête pour demain.",
+      "more": "En savoir plus",
+      "items": [
+        {
+          "title": "Réseaux informatiques",
+          "description": "Conception et déploiement d’infrastructures LAN performantes, évolutives et sécurisées."
+        },
+        {
+          "title": "Wi‑Fi Professionnel",
+          "description": "Couverture Wi-Fi optimisée, gestion centralisée et contrôle d’accès pour vos équipes."
+        },
+        {
+          "title": "Télécommunications",
+          "description": "Interconnexions, téléphonie IP et solutions de communication unifiées adaptées à votre activité."
+        },
+        {
+          "title": "Fibre Optique",
+          "description": "Câblage structuré, raccordement et préparation de vos bâtiments pour le très haut débit."
+        },
+        {
+          "title": "Cybersécurité",
+          "description": "Protection proactive de vos équipements, données et accès contre les menaces numériques."
+        },
+        {
+          "title": "Vidéosurveillance IP",
+          "description": "Systèmes de surveillance haute définition, supervision à distance et archivage sécurisé."
+        }
+      ]
+    },
+    "reasons": {
+      "eyebrow": "Pourquoi nous choisir",
+      "title": "La confiance se construit sur des engagements forts",
+      "description": "Nous associons exigence technique, accompagnement humain et vision durable pour sécuriser vos projets.",
+      "items": [
+        {
+          "title": "Expertise technique",
+          "description": "Des équipes qualifiées maîtrisant les architectures réseau, télécoms et sécurité."
+        },
+        {
+          "title": "Solutions certifiées",
+          "description": "Des équipements fiables et des procédures validées selon les standards professionnels."
+        },
+        {
+          "title": "Support réactif",
+          "description": "Une assistance disponible pour diagnostiquer et résoudre rapidement les incidents."
+        },
+        {
+          "title": "Technologies modernes",
+          "description": "Des solutions évolutives conçues avec les technologies les plus performantes."
+        },
+        {
+          "title": "Sécurité avancée",
+          "description": "Une protection multicouche de vos réseaux, données, utilisateurs et équipements."
+        },
+        {
+          "title": "Disponibilité",
+          "description": "Des infrastructures surveillées pour garantir continuité de service et performance."
+        }
+      ]
+    },
+    "projects": {
+      "eyebrow": "Réalisations",
+      "title": "Des projets concrets, des infrastructures durables",
+      "description": "Quelques exemples de projets d’intégration réseau et de sécurité conçus pour les besoins des entreprises.",
+      "disclaimer": "Les indicateurs présentés sont des exemples illustratifs de périmètres projet.",
+      "items": [
+        {
+          "title": "Déploiement Wi-Fi d’entreprise",
+          "category": "Connectivité",
+          "image": "project-wifi.svg",
+          "alt": "Illustration d’un réseau Wi-Fi professionnel dans des bureaux",
+          "stat": "12 zones",
+          "statLabel": "couverture Wi-Fi"
+        },
+        {
+          "title": "Installation fibre optique",
+          "category": "Très haut débit",
+          "image": "project-fiber.svg",
+          "alt": "Illustration d’une installation et d’un raccordement fibre optique",
+          "stat": "3,2 km",
+          "statLabel": "de fibre déployée"
+        },
+        {
+          "title": "Réseau multisite",
+          "category": "Interconnexion",
+          "image": "project-multisite.svg",
+          "alt": "Illustration de plusieurs sites reliés par un réseau sécurisé",
+          "stat": "5 sites",
+          "statLabel": "interconnectés"
+        },
+        {
+          "title": "Mise en place de pare-feu",
+          "category": "Cybersécurité",
+          "image": "project-firewall.svg",
+          "alt": "Illustration d’un pare-feu protégeant une infrastructure informatique",
+          "stat": "24/7",
+          "statLabel": "protection réseau"
+        }
+      ]
+    },
+    "about": {
+      "eyebrow": "À propos d’OriaConnect",
+      "title": "L’expertise au service de votre croissance",
+      "description": "Nous concevons des environnements numériques fiables pour permettre aux entreprises de rester connectées, protégées et performantes.",
+      "missionLabel": "Notre mission",
+      "missionTitle": "Connecter les entreprises",
+      "missionDescription": "Connecter les entreprises grâce à des infrastructures fiables, sécurisées et performantes.",
+      "visionLabel": "Notre vision",
+      "visionTitle": "Bâtir l’avenir numérique",
+      "visionDescription": "Devenir un acteur majeur de l’intégration réseau et des télécommunications en Afrique de l’Ouest.",
+      "valuesLabel": "Nos valeurs",
+      "values": ["Excellence", "Innovation", "Sécurité", "Satisfaction client"]
+    },
+    "solutions": {
+      "eyebrow": "Nos solutions",
+      "title": "Une infrastructure connectée, sécurisée et évolutive",
+      "items": [
+        "Audit et conseil",
+        "Installation professionnelle",
+        "Supervision & maintenance",
+        "Formation des équipes"
+      ],
+      "statusTitle": "ÉTAT DU RÉSEAU",
+      "availability": "Disponibilité",
+      "availabilityValue": "99.9%",
+      "security": "Sécurité",
+      "securityStatus": "Active",
+      "performance": "Performance",
+      "performanceStatus": "Optimale"
+    },
+    "cta": {
+      "eyebrow": "Votre projet commence ici",
+      "title": "Construisons une infrastructure fiable ensemble.",
+      "button": "Contactez-nous"
+    },
+    "footer": {
+      "description": "Ingénierie réseau, télécommunications et sécurité numérique pour accompagner la croissance des entreprises.",
+      "companyInfo": "Informations société",
+      "quickLinks": "Liens rapides",
+      "services": "Services",
+      "contact": "Contact",
+      "socialNetworks": "Réseaux sociaux",
+      "copyright": "Tous droits réservés.",
+      "tagline": "Conçu pour connecter l’avenir."
+    }
+  },
+  "contact": {
+    "eyebrow": "Parlons de votre projet",
+    "title": "Construisons ensemble votre prochaine connexion.",
+    "description": "Notre équipe est à votre écoute pour étudier vos besoins en réseau, télécommunications et sécurité.",
+    "formTitle": "Envoyez-nous un message",
+    "formDescription": "Décrivez votre besoin, nous vous répondrons dans les meilleurs délais.",
+    "name": "Nom complet",
+    "namePlaceholder": "Votre nom",
+    "company": "Entreprise",
+    "companyPlaceholder": "Nom de votre entreprise",
+    "email": "Adresse e-mail",
+    "emailPlaceholder": "vous@entreprise.com",
+    "phone": "Téléphone",
+    "phonePlaceholder": "+225 00 00 00 00 00",
+    "subject": "Sujet de votre demande",
+    "subjectOptions": [
+      "Demande de devis",
+      "Réseaux informatiques",
+      "Wi-Fi entreprise",
+      "Fibre optique",
+      "Cybersécurité",
+      "Autre demande"
+    ],
+    "message": "Votre message",
+    "messagePlaceholder": "Parlez-nous de votre projet...",
+    "send": "Envoyer ma demande",
+    "requiredNote": "Votre application de messagerie s’ouvrira pour envoyer votre demande.",
+    "contactTitle": "Coordonnées",
+    "contactSubtitle": "Restons en contact",
+    "telephoneLabel": "Téléphone",
+    "emailLabel": "E-mail",
+    "addressLabel": "Adresse",
+    "address": "Abidjan, Côte d’Ivoire",
+    "findUs": "Nous trouver",
+    "mapLink": "Ouvrir la carte",
+    "mapTitle": "Carte Google Maps centrée sur Abidjan, Côte d’Ivoire",
+    "backHome": "Retour à l’accueil"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "description": "La page demandée n’existe pas ou a été déplacée.",
+    "backHome": "Retour à l’accueil"
+  }
+}
